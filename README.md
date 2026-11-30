@@ -7,7 +7,7 @@
 
 Morialta was developed as part of a Movember challenge in 2026, to help raise money for men’s health awareness and support. Morialta is named after a suburb in Adelaide, my hometown.
 
-To see how Movember was created, head to: https://www.instagram.com/fontsbydrawcard, or https://type.drawcard.com.au/mofonts/
+To see how Morialta was created, head to: https://www.instagram.com/fontsbydrawcard, or https://type.drawcard.com.au/mofonts/
 
 To learn more about Movember and how you can support it, visit: https://movember.com/
 
