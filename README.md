@@ -1,6 +1,8 @@
 ## Morialta
 ### A Movember MoFonts Challenge (2026)
 
+# Download the font [here](https://github.com/drawcard/font-morialta/archive/refs/heads/main.zip)
+
 Morialta was developed as part of a Movember challenge in 2026, to help raise money for men’s health awareness and support. Morialta is named after a suburb in Adelaide, my hometown.
 
 To see how Movember was created, head to: https://www.instagram.com/fontsbydrawcard, or https://type.drawcard.com.au/mofonts/
