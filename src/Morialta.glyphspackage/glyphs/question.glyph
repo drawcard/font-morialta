@@ -1,0 +1,56 @@
+{
+glyphname = question;
+kernLeft = KO_question;
+kernRight = KO_question;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(264,196,l),
+(252,280,o),
+(275,340,o),
+(327,363,cs),
+(423,406,o),
+(477,474,o),
+(477,551,cs),
+(477,656,o),
+(405,714,o),
+(276,714,cs),
+(185,714,o),
+(111,681,o),
+(68,621,c),
+(124,555,l),
+(159,622,o),
+(214,660,o),
+(277,660,cs),
+(358,660,o),
+(403,623,o),
+(403,556,cs),
+(403,507,o),
+(354,449,o),
+(265,393,cs),
+(201,353,o),
+(172,282,o),
+(185,196,c)
+);
+},
+{
+pos = (67,0);
+ref = period;
+}
+);
+width = 522;
+}
+);
+metricLeft = "=S";
+metricRight = "=S";
+unicode = 63;
+userData = {
+KernOnSpecialSpacing = {
+L = "spaced-off";
+};
+};
+}

@@ -1,0 +1,41 @@
+{
+glyphname = divide;
+kernLeft = KO_plus;
+kernRight = KO_plus;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(497,299,l),
+(497,362,l),
+(90,362,l),
+(90,299,l)
+);
+},
+{
+pos = (237,113);
+ref = _part.dot;
+scale = (0.8059,0.8059);
+},
+{
+pos = (237,458);
+ref = _part.dot;
+scale = (0.8059,0.8059);
+}
+);
+width = 587;
+}
+);
+metricLeft = "=hyphen";
+metricRight = "=hyphen";
+unicode = 247;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

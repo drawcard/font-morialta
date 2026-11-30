@@ -1,0 +1,60 @@
+{
+glyphname = degree;
+kernRight = KO_degree;
+layers = (
+{
+guides = (
+{
+pos = (-50,452);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(230,452,o),
+(279,499,o),
+(279,575,cs),
+(279,652,o),
+(230,701,o),
+(152,701,cs),
+(74,701,o),
+(25,652,o),
+(25,575,cs),
+(25,499,o),
+(74,452,o),
+(152,452,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(105,486,o),
+(84,514,o),
+(84,575,cs),
+(84,641,o),
+(105,672,o),
+(152,672,cs),
+(199,672,o),
+(221,641,o),
+(221,575,c),
+(221,514,o),
+(199,486,o),
+(152,486,cs)
+);
+}
+);
+width = 324;
+}
+);
+metricLeft = "=onesuperior";
+metricRight = "=onesuperior";
+unicode = 176;
+userData = {
+KernOnSpecialSpacing = {
+L = superiors;
+R = superiors;
+};
+};
+}

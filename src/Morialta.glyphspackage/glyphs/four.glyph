@@ -1,0 +1,42 @@
+{
+glyphname = four;
+kernLeft = KO_four;
+kernRight = KO_four;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(195,339,o),
+(356,337,o),
+(507,312,c),
+(507,360,l),
+(375,386,o),
+(212,385,o),
+(80,355,c),
+(83,328,l),
+(252,658,l),
+(170,658,l),
+(16,316,l),
+(26,305,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(432,0,l),
+(432,700,l),
+(352,700,l),
+(352,0,l)
+);
+}
+);
+width = 525;
+}
+);
+metricLeft = "=A";
+metricRight = "=L";
+unicode = 52;
+}

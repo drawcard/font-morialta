@@ -1,0 +1,27 @@
+{
+glyphname = comma;
+kernLeft = KO_comma;
+kernRight = KO_quotedblbase;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (90,-573);
+ref = _part.comma;
+}
+);
+width = 273;
+}
+);
+metricLeft = "=period";
+metricRight = "=period";
+unicode = 44;
+userData = {
+KernOnSpecialSpacing = {
+L = period;
+R = period;
+};
+};
+}

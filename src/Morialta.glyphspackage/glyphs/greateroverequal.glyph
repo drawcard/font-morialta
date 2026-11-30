@@ -1,0 +1,24 @@
+{
+glyphname = greateroverequal;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (15,-112);
+ref = equal;
+scale = (0.8295,0.5921);
+},
+{
+pos = (26,183);
+ref = greater;
+scale = (0.8666,0.6186);
+}
+);
+width = 517;
+}
+);
+metricLeft = "=equal";
+metricRight = "=equal";
+unicode = 8807;
+}

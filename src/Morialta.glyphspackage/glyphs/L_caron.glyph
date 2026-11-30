@@ -1,0 +1,22 @@
+{
+glyphname = Lcaron;
+kernLeft = KO_H;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = L;
+},
+{
+alignment = -1;
+pos = (387,-39);
+ref = caroncomb.alt;
+slant = (-9.925,0);
+}
+);
+width = 558;
+}
+);
+unicode = 317;
+}

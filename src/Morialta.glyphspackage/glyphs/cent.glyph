@@ -1,0 +1,30 @@
+{
+glyphname = cent;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(232,-92,l),
+(352,576,l),
+(304,576,l),
+(184,-92,l)
+);
+},
+{
+ref = c;
+}
+);
+width = 522;
+}
+);
+unicode = 162;
+userData = {
+KernOnSpecialSpacing = {
+L = symbols;
+R = symbols;
+};
+};
+}

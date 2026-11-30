@@ -1,0 +1,27 @@
+{
+glyphname = bar;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(328,-200,l),
+(328,800,l),
+(248,800,l),
+(248,-200,l)
+);
+}
+);
+width = 600;
+}
+);
+unicode = 124;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

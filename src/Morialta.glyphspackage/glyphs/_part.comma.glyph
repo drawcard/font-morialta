@@ -1,0 +1,22 @@
+{
+export = 0;
+glyphname = _part.comma;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(43,499,l),
+(93,700,l),
+(-12,700,l),
+(0,700,l),
+(0,499,l)
+);
+}
+);
+width = 93;
+}
+);
+}

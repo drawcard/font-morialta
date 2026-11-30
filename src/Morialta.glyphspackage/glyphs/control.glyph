@@ -1,0 +1,24 @@
+{
+glyphname = control;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(322,648,l),
+(497,474,l),
+(525,502,l),
+(322,704,l),
+(120,502,l),
+(148,474,l)
+);
+}
+);
+width = 645;
+}
+);
+metricRight = "=|";
+unicode = 8963;
+}

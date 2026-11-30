@@ -1,0 +1,21 @@
+{
+glyphname = Ehookabove;
+kernLeft = KO_H;
+kernRight = KO_E;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (87,200);
+ref = hookabovecomb;
+}
+);
+width = 583;
+}
+);
+unicode = 7866;
+}

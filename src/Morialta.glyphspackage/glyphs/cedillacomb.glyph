@@ -1,0 +1,50 @@
+{
+glyphname = cedillacomb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+pos = (63,0);
+},
+{
+name = bottom;
+pos = (65,-184);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(82,-231,o),
+(199,-194,o),
+(199,-109,cs),
+(199,-35,o),
+(128,-12,o),
+(71,-25,c),
+(95,16,l),
+(36,16,l),
+(6,-60,l),
+(26,-77,l),
+(91,-55,o),
+(126,-56,o),
+(126,-106,cs),
+(126,-160,o),
+(60,-171,o),
+(28,-130,c),
+(0,-184,l)
+);
+}
+);
+width = 199;
+}
+);
+unicode = 807;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

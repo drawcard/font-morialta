@@ -1,0 +1,21 @@
+{
+glyphname = Uhungarumlaut;
+kernLeft = KO_U;
+kernRight = KO_U;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (217,200);
+ref = hungarumlautcomb;
+}
+);
+width = 679;
+}
+);
+unicode = 368;
+}

@@ -1,0 +1,32 @@
+{
+glyphname = colon;
+kernLeft = KO_colon;
+kernRight = KO_colon;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (90,1);
+ref = _part.dot;
+},
+{
+alignment = -1;
+pos = (90,388);
+ref = _part.dot;
+}
+);
+width = 320;
+}
+);
+metricLeft = "=period";
+metricRight = "=period";
+unicode = 58;
+userData = {
+KernOnSpecialSpacing = {
+L = "spaced-off";
+R = "spaced-off";
+};
+};
+}

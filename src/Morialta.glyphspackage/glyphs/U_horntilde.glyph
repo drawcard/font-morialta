@@ -1,0 +1,21 @@
+{
+glyphname = Uhorntilde;
+kernLeft = KO_U;
+kernRight = KO_Uhorn;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = Uhorn;
+},
+{
+pos = (198,200);
+ref = tildecomb;
+}
+);
+width = 679;
+}
+);
+unicode = 7918;
+}

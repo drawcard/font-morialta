@@ -1,0 +1,21 @@
+{
+glyphname = Racute;
+kernLeft = KO_H;
+kernRight = KO_R;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = R;
+},
+{
+pos = (232,201);
+ref = acutecomb;
+}
+);
+width = 651;
+}
+);
+unicode = 340;
+}

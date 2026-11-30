@@ -1,0 +1,17 @@
+{
+glyphname = three.numr;
+kernLeft = KO_three.numr;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,320);
+ref = three.dnom;
+}
+);
+width = 416;
+}
+);
+metricRight = three.dnom;
+}

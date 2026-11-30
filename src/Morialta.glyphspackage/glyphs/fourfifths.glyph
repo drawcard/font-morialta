@@ -1,0 +1,30 @@
+{
+glyphname = fourfifths;
+kernRight = KO_onefifth;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (74,0);
+ref = four.numr;
+},
+{
+alignment = -1;
+pos = (383,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (535,0);
+ref = five.dnom;
+}
+);
+width = 934;
+}
+);
+metricLeft = "=X";
+metricRight = "=X";
+unicode = 8536;
+}

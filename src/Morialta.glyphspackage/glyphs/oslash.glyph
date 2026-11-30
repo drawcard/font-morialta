@@ -1,0 +1,26 @@
+{
+glyphname = oslash;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(496,486,l),
+(458,518,l),
+(50,20,l),
+(88,-12,l)
+);
+},
+{
+ref = o;
+}
+);
+width = 536;
+}
+);
+metricLeft = "=o";
+metricRight = "=o";
+unicode = 248;
+}

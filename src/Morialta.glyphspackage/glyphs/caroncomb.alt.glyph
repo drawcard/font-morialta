@@ -1,0 +1,27 @@
+{
+glyphname = caroncomb.alt;
+layers = (
+{
+anchors = (
+{
+name = _topright;
+pos = (-20,800);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (-40,0);
+ref = acutecomb;
+}
+);
+width = 127;
+}
+);
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

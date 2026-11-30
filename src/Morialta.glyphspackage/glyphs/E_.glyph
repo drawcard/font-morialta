@@ -1,0 +1,64 @@
+{
+glyphname = E;
+kernLeft = KO_H;
+kernRight = KO_E;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (298,0);
+},
+{
+name = ogonek;
+pos = (556,0);
+},
+{
+name = top;
+pos = (298,700);
+},
+{
+name = topleft;
+pos = (46,700);
+}
+);
+layerId = m01;
+metricLeft = "=H";
+metricRight = "=H*0.5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(118,0,l),
+(170,0,l),
+(538,0,l),
+(538,71,l),
+(125,61,l),
+(170,26,l),
+(170,395,l),
+(125,350,l),
+(448,340,l),
+(448,410,l),
+(125,400,l),
+(170,365,l),
+(170,681,l),
+(125,646,l),
+(530,636,l),
+(530,700,l),
+(170,700,l),
+(118,700,l),
+(90,700,l),
+(90,0,l)
+);
+}
+);
+width = 583;
+}
+);
+metricLeft = "=H";
+metricRight = "=H/2";
+unicode = 69;
+userData = {
+KernOnName = E;
+};
+}

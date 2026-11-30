@@ -1,0 +1,31 @@
+{
+glyphname = twothirds;
+kernLeft = KO_twothirds;
+kernRight = KO_three.dnom;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (22,0);
+ref = two.numr;
+},
+{
+alignment = -1;
+pos = (381,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (443,0);
+ref = three.dnom;
+}
+);
+width = 859;
+}
+);
+metricLeft = "=X";
+metricRight = "=X";
+unicode = 8532;
+}

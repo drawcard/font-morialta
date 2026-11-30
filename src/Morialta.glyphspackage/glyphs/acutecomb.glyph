@@ -1,0 +1,34 @@
+{
+glyphname = acutecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (56,500);
+},
+{
+name = top;
+pos = (73,700);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (-134,176);
+ref = quotesingle;
+scale = (1,0.802);
+slant = (11.8875,0);
+}
+);
+width = 146;
+}
+);
+unicode = 769;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

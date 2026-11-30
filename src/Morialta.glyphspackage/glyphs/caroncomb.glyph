@@ -1,0 +1,33 @@
+{
+glyphname = caroncomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (142,500);
+},
+{
+name = top;
+pos = (142,720);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (0,1299);
+ref = circumflexcomb;
+scale = (1,-1);
+}
+);
+width = 283;
+}
+);
+unicode = 780;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

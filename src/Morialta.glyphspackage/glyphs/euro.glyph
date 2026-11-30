@@ -1,0 +1,42 @@
+{
+glyphname = euro;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(522,363,l),
+(541,425,l),
+(95,425,l),
+(75,363,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(489,253,l),
+(508,315,l),
+(95,315,l),
+(75,253,l)
+);
+},
+{
+pos = (104,0);
+ref = C;
+}
+);
+width = 834;
+}
+);
+metricLeft = "=C";
+metricRight = "=C";
+unicode = 8364;
+userData = {
+KernOnSpecialSpacing = {
+L = symbols;
+R = symbols;
+};
+};
+}

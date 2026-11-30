@@ -1,0 +1,27 @@
+{
+glyphname = macron;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (142,625);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(292,704,l),
+(292,762,l),
+(0,762,l),
+(0,704,l)
+);
+}
+);
+width = 292;
+}
+);
+unicode = 175;
+}

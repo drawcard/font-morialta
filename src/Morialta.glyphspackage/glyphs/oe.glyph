@@ -1,0 +1,24 @@
+{
+glyphname = oe;
+kernLeft = KO_e;
+kernRight = KO_e;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = o;
+},
+{
+pos = (376,0);
+ref = e;
+}
+);
+width = 862;
+}
+);
+metricLeft = "=o";
+metricRight = "=e";
+unicode = 339;
+}

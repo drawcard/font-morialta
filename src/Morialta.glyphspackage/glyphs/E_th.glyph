@@ -1,0 +1,29 @@
+{
+glyphname = Eth;
+kernLeft = KO_Eth;
+kernRight = KO_D;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(378,317,l),
+(378,385,l),
+(90,385,l),
+(90,317,l)
+);
+},
+{
+pos = (86,0);
+ref = D;
+}
+);
+width = 799;
+}
+);
+metricLeft = "=D";
+metricRight = "=D";
+unicode = 208;
+}

@@ -1,0 +1,21 @@
+{
+glyphname = Ohornhookabove;
+kernLeft = KO_O;
+kernRight = KO_Ohorn;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = Ohorn;
+},
+{
+pos = (175,204);
+ref = hookabovecomb;
+}
+);
+width = 773;
+}
+);
+unicode = 7902;
+}

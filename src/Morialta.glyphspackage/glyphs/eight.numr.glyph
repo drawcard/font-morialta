@@ -1,0 +1,16 @@
+{
+glyphname = eight.numr;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,320);
+ref = eight.dnom;
+}
+);
+width = 417;
+}
+);
+metricRight = eight.dnom;
+}

@@ -1,0 +1,27 @@
+{
+glyphname = guillemetright;
+kernLeft = KO_guillemetright;
+kernRight = KO_guillemetright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (477,0);
+ref = guillemetleft;
+scale = (-1,1);
+}
+);
+width = 477;
+}
+);
+metricLeft = "=period";
+metricRight = "=period";
+unicode = 187;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

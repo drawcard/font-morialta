@@ -1,0 +1,24 @@
+{
+glyphname = onefraction;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (40,0);
+ref = one.numr;
+},
+{
+alignment = -1;
+pos = (337,0);
+ref = fraction;
+}
+);
+width = 712;
+}
+);
+metricLeft = "=X";
+metricRight = "=X";
+unicode = 8543;
+}

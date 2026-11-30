@@ -1,0 +1,35 @@
+{
+glyphname = guilsinglleft;
+kernLeft = KO_guilsinglleft;
+kernRight = KO_guilsinglleft;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(347,151,l),
+(158,275,l),
+(158,243,l),
+(347,403,l),
+(347,480,l),
+(150,328,l),
+(150,200,l),
+(347,67,l)
+);
+}
+);
+width = 437;
+}
+);
+metricLeft = "=parenleft*2";
+metricRight = "=parenright*2";
+unicode = 8249;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

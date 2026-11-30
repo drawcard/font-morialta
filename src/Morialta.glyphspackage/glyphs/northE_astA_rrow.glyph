@@ -1,0 +1,21 @@
+{
+glyphname = northEastArrow;
+kernLeft = KO_northEastArrow;
+kernRight = KO_northEastArrow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+angle = -45;
+pos = (-94,321);
+ref = upArrow;
+}
+);
+width = 746;
+}
+);
+metricLeft = "=H";
+metricRight = "=H";
+unicode = 8599;
+}

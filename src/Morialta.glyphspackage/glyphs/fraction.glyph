@@ -1,0 +1,27 @@
+{
+glyphname = fraction;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-98,0,l),
+(330,700,l),
+(280,700,l),
+(-148,0,l)
+);
+}
+);
+width = 182;
+}
+);
+unicode = 8260;
+userData = {
+KernOnSpecialSpacing = {
+L = fraction;
+R = fraction;
+};
+};
+}

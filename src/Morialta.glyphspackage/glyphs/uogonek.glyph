@@ -1,0 +1,21 @@
+{
+glyphname = uogonek;
+kernLeft = KO_u;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (355,13);
+ref = ogonekcomb;
+}
+);
+width = 553;
+}
+);
+unicode = 371;
+}

@@ -1,0 +1,17 @@
+{
+glyphname = caron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,1299);
+ref = circumflexcomb;
+scale = (1,-1);
+}
+);
+width = 283;
+}
+);
+unicode = 711;
+}

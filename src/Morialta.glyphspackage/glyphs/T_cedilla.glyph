@@ -1,0 +1,21 @@
+{
+glyphname = Tcedilla;
+kernLeft = KO_T;
+kernRight = KO_T;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = T;
+},
+{
+pos = (205,-9);
+ref = cedillacomb;
+}
+);
+width = 536;
+}
+);
+unicode = 354;
+}

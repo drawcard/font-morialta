@@ -1,0 +1,33 @@
+{
+glyphname = dotaccentcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (70,500);
+},
+{
+name = top;
+pos = (70,710);
+}
+);
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (0,583);
+ref = _part.dot;
+}
+);
+width = 140;
+}
+);
+unicode = 775;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

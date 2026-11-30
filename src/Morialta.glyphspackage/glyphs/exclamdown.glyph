@@ -1,0 +1,22 @@
+{
+glyphname = exclamdown;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,557);
+ref = exclam;
+scale = (1,-1);
+}
+);
+width = 236;
+}
+);
+unicode = 161;
+userData = {
+KernOnSpecialSpacing = {
+R = "spaced-off";
+};
+};
+}

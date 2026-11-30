@@ -1,0 +1,31 @@
+{
+glyphname = minus;
+kernLeft = KO_minus;
+kernRight = KO_plus;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(510,293,l),
+(510,361,l),
+(90,361,l),
+(90,293,l)
+);
+}
+);
+width = 600;
+}
+);
+metricLeft = "=hyphen";
+metricRight = "=hyphen";
+unicode = 8722;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

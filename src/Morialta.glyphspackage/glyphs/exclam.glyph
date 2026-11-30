@@ -1,0 +1,33 @@
+{
+glyphname = exclam;
+kernLeft = KO_exclam;
+kernRight = KO_exclam;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(191,197,l),
+(211,700,l),
+(111,700,l),
+(131,197,l)
+);
+},
+{
+ref = period;
+}
+);
+width = 320;
+}
+);
+metricLeft = "=I";
+metricRight = "=I";
+unicode = 33;
+userData = {
+KernOnSpecialSpacing = {
+L = "spaced-off";
+};
+};
+}

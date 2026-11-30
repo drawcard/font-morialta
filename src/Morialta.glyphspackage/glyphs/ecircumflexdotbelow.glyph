@@ -1,0 +1,25 @@
+{
+glyphname = ecircumflexdotbelow;
+kernLeft = KO_e;
+kernRight = KO_ecaron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (194,0);
+ref = dotbelowcomb;
+},
+{
+pos = (122,0);
+ref = circumflexcomb;
+}
+);
+width = 486;
+}
+);
+unicode = 7879;
+}

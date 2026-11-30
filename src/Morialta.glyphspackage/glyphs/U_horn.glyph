@@ -1,0 +1,21 @@
+{
+glyphname = Uhorn;
+kernLeft = KO_U;
+kernRight = KO_Uhorn;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (599,233);
+ref = horncomb;
+}
+);
+width = 679;
+}
+);
+unicode = 431;
+}

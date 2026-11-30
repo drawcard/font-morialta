@@ -1,0 +1,30 @@
+{
+glyphname = ellipsis;
+kernLeft = KO_period;
+kernRight = KO_period;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (90,0);
+ref = _part.dot;
+},
+{
+pos = (350,0);
+ref = _part.dot;
+},
+{
+alignment = -1;
+pos = (610,0);
+ref = _part.dot;
+}
+);
+width = 840;
+}
+);
+metricLeft = "=period";
+metricRight = "=period";
+unicode = 8230;
+}

@@ -1,0 +1,16 @@
+{
+glyphname = five.numr;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,320);
+ref = five.dnom;
+}
+);
+width = 287;
+}
+);
+metricRight = five.dnom;
+}

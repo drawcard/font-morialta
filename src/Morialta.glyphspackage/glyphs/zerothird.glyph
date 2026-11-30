@@ -1,0 +1,30 @@
+{
+glyphname = zerothird;
+kernRight = KO_three.dnom;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (15,0);
+ref = zero.numr;
+},
+{
+alignment = -1;
+pos = (356,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (418,0);
+ref = three.dnom;
+}
+);
+width = 834;
+}
+);
+metricLeft = "=X";
+metricRight = "=X";
+unicode = 8585;
+}

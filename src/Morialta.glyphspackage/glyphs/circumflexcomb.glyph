@@ -1,0 +1,39 @@
+{
+glyphname = circumflexcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (142,500);
+},
+{
+name = top;
+pos = (142,720);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(57,579,l),
+(141,640,l),
+(226,579,l),
+(283,579,l),
+(141,720,l),
+(0,579,l)
+);
+}
+);
+width = 283;
+}
+);
+unicode = 770;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

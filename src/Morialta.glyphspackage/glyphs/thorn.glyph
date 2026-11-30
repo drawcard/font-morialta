@@ -1,0 +1,25 @@
+{
+glyphname = thorn;
+kernRight = KO_o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(101,-180,l),
+(101,699,l),
+(39,699,l),
+(39,-180,l)
+);
+},
+{
+ref = o;
+}
+);
+width = 528;
+}
+);
+unicode = 254;
+}

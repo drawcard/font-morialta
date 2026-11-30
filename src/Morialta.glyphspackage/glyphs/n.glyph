@@ -1,0 +1,45 @@
+{
+glyphname = n;
+kernLeft = KO_n;
+kernRight = KO_n;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (292,0);
+},
+{
+name = top;
+pos = (292,500);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(150,0,l),
+(150,333,ls),
+(150,426,o),
+(140,473,o),
+(120,500,c),
+(40,486,l),
+(70,440,o),
+(70,369,o),
+(70,276,cs),
+(70,0,l)
+);
+},
+{
+ref = _part.n_shoulder;
+}
+);
+width = 553;
+}
+);
+unicode = 110;
+userData = {
+KernOnName = n;
+};
+}

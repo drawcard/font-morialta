@@ -1,0 +1,21 @@
+{
+glyphname = uhorndotbelow;
+kernLeft = KO_u;
+kernRight = KO_uhorn;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = uhorn;
+},
+{
+pos = (199,0);
+ref = dotbelowcomb;
+}
+);
+width = 553;
+}
+);
+unicode = 7921;
+}

@@ -1,0 +1,25 @@
+{
+glyphname = bullet;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-143,163);
+ref = period;
+scale = (2.5937,2.5937);
+}
+);
+width = 544;
+}
+);
+metricLeft = "=period";
+metricRight = "=period";
+unicode = 8226;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

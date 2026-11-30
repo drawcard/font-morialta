@@ -1,0 +1,40 @@
+{
+glyphname = florin;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+attr = {
+strokeHeight = 48;
+strokeWidth = 80;
+};
+closed = 0;
+nodes = (
+(504,674,l),
+(380,674,o),
+(329,514,o),
+(287,359,cs),
+(243,198,o),
+(189,27,o),
+(50,27,cs)
+);
+},
+{
+attr = {
+strokeWidth = 58;
+};
+closed = 0;
+nodes = (
+(147,409,l),
+(459,409,l)
+);
+}
+);
+width = 524;
+}
+);
+metricLeft = "=f";
+metricRight = "=f";
+unicode = 402;
+}

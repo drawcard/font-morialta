@@ -1,0 +1,40 @@
+{
+glyphname = equal;
+kernLeft = KO_equal;
+kernRight = KO_equal;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(497,386,l),
+(497,449,l),
+(90,449,l),
+(90,386,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(497,189,l),
+(497,252,l),
+(90,252,l),
+(90,189,l)
+);
+}
+);
+width = 587;
+}
+);
+metricLeft = "=hyphen";
+metricRight = "=hyphen";
+unicode = 61;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

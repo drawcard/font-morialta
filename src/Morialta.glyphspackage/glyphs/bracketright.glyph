@@ -1,0 +1,24 @@
+{
+glyphname = bracketright;
+kernLeft = KO_bracketright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (429,0);
+ref = bracketleft;
+scale = (-1,1);
+}
+);
+width = 429;
+}
+);
+unicode = 93;
+userData = {
+KernOnSpecialSpacing = {
+L = parenthesis;
+R = NoKerning;
+};
+};
+}

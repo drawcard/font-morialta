@@ -1,0 +1,21 @@
+{
+glyphname = ydotbelow;
+kernLeft = KO_y;
+kernRight = KO_y;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = y;
+},
+{
+pos = (171,-200);
+ref = dotbelowcomb;
+}
+);
+width = 462;
+}
+);
+unicode = 7925;
+}

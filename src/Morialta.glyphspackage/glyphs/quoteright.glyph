@@ -1,0 +1,26 @@
+{
+glyphname = quoteright;
+kernLeft = KO_quoteright;
+kernRight = KO_quoteright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,651);
+ref = comma;
+}
+);
+width = 273;
+}
+);
+metricLeft = "=quotedbl";
+metricRight = "=quotedbl";
+unicode = 8217;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

@@ -1,0 +1,21 @@
+{
+glyphname = ecaron;
+kernLeft = KO_e;
+kernRight = KO_ecaron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (122,0);
+ref = caroncomb;
+}
+);
+width = 486;
+}
+);
+unicode = 283;
+}

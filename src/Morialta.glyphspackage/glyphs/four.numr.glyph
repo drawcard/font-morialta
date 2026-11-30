@@ -1,0 +1,16 @@
+{
+glyphname = four.numr;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,320);
+ref = four.dnom;
+}
+);
+width = 309;
+}
+);
+metricRight = four.dnom;
+}

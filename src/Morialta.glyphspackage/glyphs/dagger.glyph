@@ -1,0 +1,33 @@
+{
+glyphname = dagger;
+kernLeft = KO_dagger;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(117,388,l),
+(117,701,l),
+(75,700,l),
+(75,388,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(165,609,l),
+(165,651,l),
+(25,651,l),
+(25,609,l)
+);
+}
+);
+width = 210;
+}
+);
+metricLeft = "=asterisk";
+metricRight = "=asterisk";
+unicode = 8224;
+}

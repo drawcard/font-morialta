@@ -1,0 +1,21 @@
+{
+glyphname = Ecircumflextilde;
+kernLeft = KO_H;
+kernRight = KO_E;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (156,200);
+ref = circumflexcomb_tildecomb;
+}
+);
+width = 583;
+}
+);
+unicode = 7876;
+}

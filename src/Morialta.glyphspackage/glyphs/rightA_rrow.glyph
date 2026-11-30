@@ -1,0 +1,21 @@
+{
+glyphname = rightArrow;
+kernLeft = KO_rightArrow;
+kernRight = KO_plus;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+angle = -90;
+pos = (90,658);
+ref = upArrow;
+}
+);
+width = 880;
+}
+);
+metricLeft = "=H";
+metricRight = "=H";
+unicode = 8594;
+}

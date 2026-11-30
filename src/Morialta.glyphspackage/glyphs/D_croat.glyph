@@ -1,0 +1,17 @@
+{
+glyphname = Dcroat;
+kernLeft = KO_Eth;
+kernRight = KO_D;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = Eth;
+}
+);
+width = 799;
+}
+);
+unicode = 272;
+}

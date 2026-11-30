@@ -1,0 +1,80 @@
+{
+glyphname = L;
+kernLeft = KO_H;
+kernRight = KO_L;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (290,0);
+},
+{
+name = center;
+pos = (290,350);
+},
+{
+name = top;
+pos = (125,700);
+},
+{
+name = topright;
+pos = (413,763);
+}
+);
+layerId = m01;
+metricLeft = "=H";
+shapes = (
+{
+closed = 1;
+nodes = (
+(236,21,o),
+(385,38,o),
+(487,0,c),
+(540,67,l),
+(448,100,o),
+(252,97,o),
+(145,66,c),
+(170,32,l),
+(170,700,l),
+(90,700,l),
+(90,0,l)
+);
+}
+);
+width = 558;
+},
+{
+associatedMasterId = m01;
+layerId = "AD41B5A3-E07A-43F7-83A3-530E54A0CAD8";
+name = "11 Nov 26 at 23:52";
+shapes = (
+{
+closed = 1;
+nodes = (
+(48,0,l),
+(128,0,l),
+(128,700,l),
+(48,700,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(76,0,l),
+(506,0,l),
+(486,68,l),
+(76,68,l)
+);
+}
+);
+width = 516;
+}
+);
+metricLeft = "=H";
+metricRight = "=H/5";
+unicode = 76;
+userData = {
+KernOnName = L;
+};
+}

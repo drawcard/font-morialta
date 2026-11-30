@@ -1,0 +1,24 @@
+{
+glyphname = Oslash;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(652,681,l),
+(606,719,l),
+(46,20,l),
+(92,-18,l)
+);
+},
+{
+ref = O;
+}
+);
+width = 736;
+}
+);
+unicode = 216;
+}

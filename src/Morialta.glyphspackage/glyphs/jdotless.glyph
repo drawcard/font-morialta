@@ -1,0 +1,39 @@
+{
+glyphname = jdotless;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (92,-200);
+},
+{
+name = top;
+pos = (115,500);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(139,-210,o),
+(153,-161,o),
+(153,-97,cs),
+(153,500,l),
+(73,500,l),
+(73,-114,ls),
+(73,-145,o),
+(65,-181,o),
+(40,-185,c),
+(112,-220,l)
+);
+}
+);
+width = 193;
+}
+);
+metricLeft = "=j";
+metricRight = "=j";
+unicode = 567;
+}

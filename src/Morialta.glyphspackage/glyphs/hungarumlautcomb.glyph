@@ -1,0 +1,37 @@
+{
+glyphname = hungarumlautcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (134,500);
+},
+{
+name = top;
+pos = (134,737);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (-40,0);
+ref = acutecomb;
+},
+{
+alignment = -1;
+pos = (101,0);
+ref = acutecomb;
+}
+);
+width = 268;
+}
+);
+unicode = 779;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

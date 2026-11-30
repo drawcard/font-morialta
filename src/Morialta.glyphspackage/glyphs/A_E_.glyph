@@ -1,0 +1,24 @@
+{
+glyphname = AE;
+kernLeft = KO_A;
+kernRight = KO_E;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = A;
+},
+{
+pos = (467,0);
+ref = E;
+}
+);
+width = 1050;
+}
+);
+metricLeft = "=A";
+metricRight = "=E";
+unicode = 198;
+}

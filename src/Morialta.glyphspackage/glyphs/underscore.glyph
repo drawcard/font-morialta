@@ -1,0 +1,31 @@
+{
+glyphname = underscore;
+kernLeft = KO_underscore;
+kernRight = KO_underscore;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(560,-68,l),
+(560,0,l),
+(90,0,l),
+(90,-68,l)
+);
+}
+);
+width = 650;
+}
+);
+metricLeft = "=H";
+metricRight = "=H";
+unicode = 95;
+userData = {
+KernOnSpecialSpacing = {
+L = underscore;
+R = underscore;
+};
+};
+}

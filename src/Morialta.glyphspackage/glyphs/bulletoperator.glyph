@@ -1,0 +1,25 @@
+{
+glyphname = bulletoperator;
+kernRight = KO_bulletoperator;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,293);
+ref = period;
+}
+);
+width = 320;
+}
+);
+metricLeft = "=plus";
+metricRight = "=plus";
+unicode = 8729;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

@@ -1,0 +1,35 @@
+{
+glyphname = horncomb;
+layers = (
+{
+anchors = (
+{
+name = _topright;
+pos = (0,446);
+},
+{
+name = topright;
+pos = (201,641);
+}
+);
+layerId = m01;
+shapes = (
+{
+attr = {
+strokeHeight = 41;
+strokeWidth = 80;
+};
+closed = 0;
+nodes = (
+(0,446,l),
+(51,446,o),
+(129,476,o),
+(136,641,c)
+);
+}
+);
+width = 176;
+}
+);
+unicode = 795;
+}

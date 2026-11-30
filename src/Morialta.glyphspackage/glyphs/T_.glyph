@@ -1,0 +1,49 @@
+{
+glyphname = T;
+kernLeft = KO_T;
+kernRight = KO_T;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (268,-9);
+},
+{
+name = center;
+pos = (268,350);
+},
+{
+name = top;
+pos = (268,700);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(308,0,l),
+(308,700,l),
+(228,700,l),
+(228,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(266,640,l),
+(518,630,l),
+(518,700,l),
+(18,700,l),
+(18,630,l)
+);
+}
+);
+width = 536;
+}
+);
+metricLeft = "=H/5";
+metricRight = "=H/5";
+unicode = 84;
+}

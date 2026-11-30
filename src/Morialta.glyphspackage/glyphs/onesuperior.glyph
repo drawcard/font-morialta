@@ -1,0 +1,43 @@
+{
+glyphname = onesuperior;
+kernLeft = KO_onesuperior;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(142,452,l),
+(142,700,l),
+(94,700,l),
+(94,452,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(77,616,o),
+(104,655,o),
+(104,667,c),
+(94,700,l),
+(75,667,o),
+(56,657,o),
+(25,657,c),
+(37,616,l)
+);
+}
+);
+width = 187;
+}
+);
+metricLeft = "=one*0.5";
+metricRight = "=one*0.5";
+unicode = 185;
+userData = {
+KernOnSpecialSpacing = {
+L = superiors;
+R = superiors;
+};
+};
+}

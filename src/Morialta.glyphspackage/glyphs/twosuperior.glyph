@@ -1,0 +1,61 @@
+{
+glyphname = twosuperior;
+kernLeft = KO_twosuperior;
+kernRight = KO_twosuperior;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(207,486,l),
+(168,492,o),
+(116,494,o),
+(63,490,c),
+(53,464,l),
+(83,485,o),
+(125,515,o),
+(151,549,cs),
+(176,582,o),
+(190,614,o),
+(190,641,cs),
+(190,679,o),
+(163,700,o),
+(115,700,cs),
+(70,700,o),
+(42,680,o),
+(38,647,c),
+(79,626,l),
+(79,648,o),
+(90,668,o),
+(111,668,cs),
+(132,668,o),
+(143,647,o),
+(143,632,cs),
+(143,614,o),
+(128,585,o),
+(105,556,cs),
+(86,532,o),
+(62,510,o),
+(34,491,c),
+(37,454,l),
+(89,457,o),
+(144,456,o),
+(191,452,c)
+);
+}
+);
+width = 230;
+}
+);
+metricLeft = "=two*0.5";
+metricRight = "=two*0.5";
+unicode = 178;
+userData = {
+KernOnSpecialSpacing = {
+L = superiors;
+R = superiors;
+};
+};
+}

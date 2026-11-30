@@ -1,0 +1,33 @@
+{
+glyphname = seven;
+kernLeft = KO_seven;
+kernRight = KO_seven;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(192,0,l),
+(251,214,o),
+(372,440,o),
+(530,672,c),
+(511,700,l),
+(45,700,l),
+(45,640,l),
+(480,640,l),
+(446,669,l),
+(295,464,o),
+(182,240,o),
+(90,0,c)
+);
+}
+);
+width = 575;
+}
+);
+metricLeft = "=Z";
+metricRight = "=Z";
+unicode = 55;
+}

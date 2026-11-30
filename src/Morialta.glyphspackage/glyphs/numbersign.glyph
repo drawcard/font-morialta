@@ -1,0 +1,52 @@
+{
+glyphname = numbersign;
+kernLeft = KO_numbersign;
+kernRight = KO_numbersign;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(239,0,l),
+(423,700,l),
+(349,700,l),
+(165,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(679,197,l),
+(693,253,l),
+(106,253,l),
+(90,197,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(473,0,l),
+(657,700,l),
+(584,700,l),
+(400,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(743,439,l),
+(757,494,l),
+(169,494,l),
+(155,439,l)
+);
+}
+);
+width = 847;
+}
+);
+metricLeft = "=H";
+metricRight = "=H";
+unicode = 35;
+}

@@ -1,0 +1,27 @@
+{
+glyphname = dotbelowcomb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+pos = (70,0);
+},
+{
+name = bottom;
+pos = (70,-205);
+}
+);
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (0,-192);
+ref = _part.dot;
+}
+);
+width = 140;
+}
+);
+unicode = 803;
+}

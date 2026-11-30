@@ -1,0 +1,19 @@
+{
+glyphname = imacron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-40,-125);
+ref = macroncomb;
+}
+);
+width = 203;
+}
+);
+unicode = 299;
+}

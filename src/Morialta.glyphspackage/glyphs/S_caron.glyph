@@ -1,0 +1,21 @@
+{
+glyphname = Scaron;
+kernLeft = KO_S;
+kernRight = KO_S;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (151,214);
+ref = caroncomb;
+}
+);
+width = 596;
+}
+);
+unicode = 352;
+}

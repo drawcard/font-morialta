@@ -1,0 +1,26 @@
+{
+glyphname = dcroat;
+kernLeft = KO_e;
+kernRight = KO_i;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(541,550,l),
+(541,609,l),
+(253,609,l),
+(253,550,l)
+);
+},
+{
+ref = d;
+}
+);
+width = 561;
+}
+);
+unicode = 273;
+}

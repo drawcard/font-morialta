@@ -1,0 +1,77 @@
+{
+glyphname = m;
+kernLeft = KO_n;
+kernRight = KO_n;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (448,3);
+},
+{
+name = top;
+pos = (442,500);
+}
+);
+layerId = m01;
+metricLeft = "=n";
+metricRight = "=n";
+shapes = (
+{
+closed = 1;
+nodes = (
+(843,-74,l),
+(818,-70,o),
+(810,-34,o),
+(810,-3,cs),
+(810,331,ls),
+(810,437,o),
+(749,504,o),
+(646,504,cs),
+(515,504,o),
+(457,394,o),
+(457,232,c),
+(480,240,l),
+(480,339,o),
+(525,447,o),
+(620,447,cs),
+(689,447,o),
+(730,392,o),
+(730,311,cs),
+(730,14,ls),
+(730,-50,o),
+(744,-99,o),
+(771,-109,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(150,0,l),
+(150,343,ls),
+(150,436,o),
+(140,463,o),
+(120,490,c),
+(40,480,l),
+(70,434,o),
+(70,369,o),
+(70,276,cs),
+(70,0,l)
+);
+},
+{
+pos = (0,1);
+ref = _part.n_shoulder;
+}
+);
+width = 883;
+}
+);
+metricLeft = "=n";
+metricRight = "=n";
+unicode = 109;
+userData = {
+KernOnName = m;
+};
+}

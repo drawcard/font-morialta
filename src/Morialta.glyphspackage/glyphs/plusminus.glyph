@@ -1,0 +1,26 @@
+{
+glyphname = plusminus;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,98);
+ref = plus;
+},
+{
+pos = (0,-212);
+ref = minus;
+}
+);
+width = 535;
+}
+);
+unicode = 177;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

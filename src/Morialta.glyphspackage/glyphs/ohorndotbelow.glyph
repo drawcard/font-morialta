@@ -1,0 +1,20 @@
+{
+glyphname = ohorndotbelow;
+kernLeft = KO_e;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = ohorn;
+},
+{
+pos = (194,0);
+ref = dotbelowcomb;
+}
+);
+width = 528;
+}
+);
+unicode = 7907;
+}

@@ -1,0 +1,39 @@
+{
+glyphname = asterisk;
+kernLeft = KO_asterisk;
+kernRight = KO_asterisk;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (131,0);
+ref = _part.asteriskbranch;
+},
+{
+alignment = -1;
+angle = -55;
+pos = (-334,258);
+ref = _part.asteriskbranch;
+},
+{
+alignment = -1;
+angle = 60;
+pos = (637,274);
+ref = _part.asteriskbranch;
+}
+);
+width = 315;
+}
+);
+metricLeft = "=degree";
+metricRight = "=degree";
+unicode = 42;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

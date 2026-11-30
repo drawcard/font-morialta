@@ -1,0 +1,33 @@
+{
+glyphname = commaturnedabovecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (46,500);
+},
+{
+name = top;
+pos = (46,800);
+}
+);
+layerId = m01;
+shapes = (
+{
+angle = 180;
+pos = (183,726);
+ref = comma;
+}
+);
+width = 93;
+}
+);
+unicode = 786;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

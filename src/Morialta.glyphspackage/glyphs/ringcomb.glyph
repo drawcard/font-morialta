@@ -1,0 +1,49 @@
+{
+glyphname = ringcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (150,500);
+},
+{
+name = top;
+pos = (150,737);
+}
+);
+layerId = m01;
+shapes = (
+{
+attr = {
+strokePos = 1;
+strokeWidth = 40;
+};
+closed = 1;
+nodes = (
+(195,575,o),
+(231,611,o),
+(231,656,cs),
+(231,701,o),
+(195,737,o),
+(150,737,cs),
+(105,737,o),
+(69,701,o),
+(69,656,cs),
+(69,611,o),
+(105,575,o),
+(150,575,cs)
+);
+}
+);
+width = 300;
+}
+);
+unicode = 778;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

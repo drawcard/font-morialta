@@ -1,0 +1,21 @@
+{
+glyphname = Ntilde;
+kernLeft = KO_N;
+kernRight = KO_N;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = N;
+},
+{
+pos = (175,200);
+ref = tildecomb;
+}
+);
+width = 656;
+}
+);
+unicode = 209;
+}

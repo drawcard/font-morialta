@@ -1,0 +1,31 @@
+{
+glyphname = oneeighth;
+kernLeft = KO_onehalf;
+kernRight = KO_three.dnom;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (40,0);
+ref = one.numr;
+},
+{
+alignment = -1;
+pos = (317,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (429,0);
+ref = eight.dnom;
+}
+);
+width = 846;
+}
+);
+metricLeft = "=X";
+metricRight = "=X";
+unicode = 8539;
+}

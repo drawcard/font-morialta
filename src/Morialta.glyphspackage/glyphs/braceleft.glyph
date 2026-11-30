@@ -1,0 +1,53 @@
+{
+glyphname = braceleft;
+kernRight = KO_braceleft;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(452,-135,l),
+(320,-135,o),
+(246,-77,o),
+(246,18,cs),
+(246,164,o),
+(205,254,o),
+(131,282,c),
+(131,258,l),
+(205,286,o),
+(246,393,o),
+(246,540,cs),
+(246,634,o),
+(320,691,o),
+(452,691,c),
+(442,725,l),
+(255,725,o),
+(151,656,o),
+(151,542,cs),
+(151,400,o),
+(124,298,o),
+(75,274,c),
+(75,266,l),
+(124,242,o),
+(151,157,o),
+(151,16,cs),
+(151,-99,o),
+(255,-169,o),
+(442,-169,c)
+);
+}
+);
+width = 497;
+}
+);
+metricLeft = "=parenleft";
+metricRight = "=parenright";
+unicode = 123;
+userData = {
+KernOnSpecialSpacing = {
+R = parenthesis;
+};
+};
+}

@@ -1,0 +1,35 @@
+{
+glyphname = asciicircum;
+kernLeft = KO_asciicircum;
+kernRight = KO_asciicircum;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(213,518,l),
+(310,683,l),
+(298,683,l),
+(383,518,l),
+(456,518,l),
+(331,701,l),
+(329,701,l),
+(268,701,l),
+(266,701,l),
+(140,518,l)
+);
+}
+);
+width = 600;
+}
+);
+unicode = 94;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

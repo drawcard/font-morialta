@@ -1,0 +1,21 @@
+{
+glyphname = Edieresis;
+kernLeft = KO_H;
+kernRight = KO_E;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (108,200);
+ref = dieresiscomb;
+}
+);
+width = 583;
+}
+);
+unicode = 203;
+}

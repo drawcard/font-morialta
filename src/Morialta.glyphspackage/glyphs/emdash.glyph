@@ -1,0 +1,31 @@
+{
+glyphname = emdash;
+kernLeft = KO_hyphen;
+kernRight = KO_hyphen;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(830,245,l),
+(830,313,l),
+(90,313,l),
+(90,245,l)
+);
+}
+);
+width = 920;
+}
+);
+metricLeft = "=H";
+metricRight = "=H";
+unicode = 8212;
+userData = {
+KernOnSpecialSpacing = {
+L = dashes;
+R = dashes;
+};
+};
+}

@@ -1,0 +1,40 @@
+{
+glyphname = parenleft;
+kernLeft = KO_parenleft;
+kernRight = KO_parenleft;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(388,-112,l),
+(252,-108,o),
+(170,47,o),
+(170,278,cs),
+(170,523,o),
+(255,688,o),
+(391,691,c),
+(381,725,l),
+(185,722,o),
+(75,562,o),
+(75,278,cs),
+(75,8,o),
+(182,-145,o),
+(378,-148,c)
+);
+}
+);
+width = 436;
+}
+);
+metricLeft = "=O";
+metricRight = "=C";
+unicode = 40;
+userData = {
+KernOnSpecialSpacing = {
+R = parenthesis;
+};
+};
+}

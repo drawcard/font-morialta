@@ -1,0 +1,27 @@
+{
+glyphname = greater;
+kernLeft = KO_greater;
+kernRight = KO_greater;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (537,0);
+ref = less;
+scale = (-1,1);
+}
+);
+width = 507;
+}
+);
+metricLeft = "=less";
+metricRight = "=less";
+unicode = 62;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

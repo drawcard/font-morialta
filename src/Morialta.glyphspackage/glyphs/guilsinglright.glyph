@@ -1,0 +1,25 @@
+{
+glyphname = guilsinglright;
+kernLeft = KO_guilsinglright;
+kernRight = KO_guilsinglright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (349,0);
+ref = guilsinglleft;
+scale = (-1,1);
+}
+);
+width = 341;
+}
+);
+unicode = 8250;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

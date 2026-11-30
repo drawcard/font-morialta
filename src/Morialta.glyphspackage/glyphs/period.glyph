@@ -1,0 +1,27 @@
+{
+glyphname = period;
+kernLeft = KO_period;
+kernRight = KO_period;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (90,0);
+ref = _part.dot;
+}
+);
+width = 320;
+}
+);
+metricLeft = "=H";
+metricRight = "=H";
+unicode = 46;
+userData = {
+KernOnSpecialSpacing = {
+L = period;
+R = period;
+};
+};
+}

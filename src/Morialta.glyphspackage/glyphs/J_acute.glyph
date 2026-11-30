@@ -1,0 +1,20 @@
+{
+glyphname = Jacute;
+kernLeft = KO_J;
+kernRight = KO_J;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = J;
+},
+{
+pos = (343,200);
+ref = acutecomb;
+}
+);
+width = 539;
+}
+);
+}

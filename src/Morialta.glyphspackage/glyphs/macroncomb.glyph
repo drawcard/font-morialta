@@ -1,0 +1,21 @@
+{
+glyphname = macroncomb;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = macron;
+}
+);
+width = 292;
+}
+);
+unicode = 772;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

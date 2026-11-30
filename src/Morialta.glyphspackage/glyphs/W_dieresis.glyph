@@ -1,0 +1,21 @@
+{
+glyphname = Wdieresis;
+kernLeft = KO_V;
+kernRight = KO_W;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = W;
+},
+{
+pos = (282,200);
+ref = dieresiscomb;
+}
+);
+width = 944;
+}
+);
+unicode = 7812;
+}

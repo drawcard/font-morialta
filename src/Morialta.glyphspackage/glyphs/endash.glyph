@@ -1,0 +1,36 @@
+{
+glyphname = endash;
+kernLeft = KO_hyphen;
+kernRight = KO_hyphen;
+layers = (
+{
+guides = (
+{
+pos = (88,252);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(643,252,l),
+(643,320,l),
+(90,320,l),
+(90,252,l)
+);
+}
+);
+width = 733;
+}
+);
+metricLeft = "=hyphen";
+metricRight = "=hyphen";
+unicode = 8211;
+userData = {
+KernOnSpecialSpacing = {
+L = dashes;
+R = dashes;
+};
+};
+}

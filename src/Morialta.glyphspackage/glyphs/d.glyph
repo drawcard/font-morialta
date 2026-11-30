@@ -1,0 +1,42 @@
+{
+glyphname = d;
+kernLeft = KO_e;
+kernRight = KO_i;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (281,0);
+},
+{
+name = center;
+pos = (421,640);
+},
+{
+name = top;
+pos = (251,505);
+},
+{
+name = topright;
+pos = (521,783);
+}
+);
+layerId = m01;
+metricLeft = "=o";
+metricRight = "=|n";
+shapes = (
+{
+alignment = -1;
+pos = (561,0);
+ref = b;
+scale = (-1,1);
+}
+);
+width = 561;
+}
+);
+metricLeft = "=o";
+metricRight = "=n";
+unicode = 100;
+}

@@ -1,0 +1,46 @@
+{
+glyphname = J;
+kernLeft = KO_J;
+kernRight = KO_J;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (269,0);
+},
+{
+name = top;
+pos = (399,700);
+}
+);
+layerId = m01;
+metricRight = "=H";
+shapes = (
+{
+closed = 1;
+nodes = (
+(366,-4,o),
+(449,82,o),
+(449,464,cs),
+(449,700,l),
+(359,700,l),
+(359,444,ls),
+(359,108,o),
+(334,52,o),
+(242,52,cs),
+(185,52,o),
+(106,95,o),
+(51,142,c),
+(22,59,l),
+(95,9,o),
+(176,-4,o),
+(233,-4,cs)
+);
+}
+);
+width = 539;
+}
+);
+unicode = 74;
+}

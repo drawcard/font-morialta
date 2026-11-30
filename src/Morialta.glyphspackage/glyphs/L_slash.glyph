@@ -1,0 +1,25 @@
+{
+glyphname = Lslash;
+kernRight = KO_L;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(308,445,l),
+(308,503,l),
+(12,356,l),
+(12,298,l)
+);
+},
+{
+ref = L;
+}
+);
+width = 558;
+}
+);
+unicode = 321;
+}

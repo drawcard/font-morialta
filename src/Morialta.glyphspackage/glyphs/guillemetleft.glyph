@@ -1,0 +1,44 @@
+{
+glyphname = guillemetleft;
+kernLeft = KO_guillemetleft;
+kernRight = KO_guillemetleft;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(387,179,l),
+(326,263,l),
+(387,348,l),
+(387,405,l),
+(246,263,l),
+(387,122,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(231,179,l),
+(170,263,l),
+(231,348,l),
+(231,405,l),
+(90,263,l),
+(231,122,l)
+);
+}
+);
+width = 477;
+}
+);
+metricLeft = "=period";
+metricRight = "=period";
+unicode = 171;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

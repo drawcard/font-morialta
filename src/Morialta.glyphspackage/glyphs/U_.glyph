@@ -1,0 +1,59 @@
+{
+glyphname = U;
+kernLeft = KO_U;
+kernRight = KO_U;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (351,0);
+},
+{
+name = ogonek;
+pos = (425,10);
+},
+{
+name = top;
+pos = (351,700);
+},
+{
+name = topright;
+pos = (599,679);
+}
+);
+layerId = m01;
+metricLeft = "=H";
+metricRight = "=H*0.75";
+shapes = (
+{
+closed = 1;
+nodes = (
+(521,-9,o),
+(611,87,o),
+(611,374,c),
+(611,700,l),
+(521,700,l),
+(521,374,l),
+(521,167,o),
+(490,30,o),
+(350,30,cs),
+(211,30,o),
+(180,167,o),
+(180,374,c),
+(181,374,l),
+(181,700,l),
+(91,700,l),
+(91,374,l),
+(90,374,l),
+(90,96,o),
+(179,-9,o),
+(350,-9,cs)
+);
+}
+);
+width = 679;
+}
+);
+unicode = 85;
+}

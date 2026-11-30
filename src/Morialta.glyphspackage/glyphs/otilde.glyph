@@ -1,0 +1,21 @@
+{
+glyphname = otilde;
+kernLeft = KO_e;
+kernRight = KO_o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (111,0);
+ref = tildecomb;
+}
+);
+width = 528;
+}
+);
+unicode = 245;
+}

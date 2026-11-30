@@ -1,0 +1,30 @@
+{
+glyphname = semicolon;
+kernLeft = KO_semicolon;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (90,388);
+ref = _part.dot;
+},
+{
+pos = (49,-4);
+ref = comma;
+}
+);
+width = 322;
+}
+);
+metricLeft = "=comma";
+metricRight = "=comma";
+unicode = 59;
+userData = {
+KernOnSpecialSpacing = {
+L = "spaced-off";
+R = "spaced-off";
+};
+};
+}

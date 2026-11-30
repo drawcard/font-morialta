@@ -1,0 +1,16 @@
+{
+glyphname = two.numr;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,320);
+ref = two.dnom;
+}
+);
+width = 389;
+}
+);
+metricRight = two.dnom;
+}

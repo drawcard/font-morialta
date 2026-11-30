@@ -1,0 +1,21 @@
+{
+glyphname = Lacute;
+kernLeft = KO_H;
+kernRight = KO_L;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = L;
+},
+{
+pos = (69,200);
+ref = acutecomb;
+}
+);
+width = 558;
+}
+);
+unicode = 313;
+}

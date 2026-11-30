@@ -1,0 +1,39 @@
+{
+glyphname = one;
+kernLeft = KO_one;
+kernRight = KO_one;
+layers = (
+{
+layerId = m01;
+metricLeft = "=t";
+shapes = (
+{
+closed = 1;
+nodes = (
+(322,0,l),
+(322,700,l),
+(242,700,l),
+(242,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(194,520,o),
+(269,634,o),
+(269,669,c),
+(242,700,l),
+(190,607,o),
+(135,580,o),
+(50,580,c),
+(82,520,l)
+);
+}
+);
+width = 412;
+}
+);
+metricLeft = "=I";
+metricRight = "=I";
+unicode = 49;
+}

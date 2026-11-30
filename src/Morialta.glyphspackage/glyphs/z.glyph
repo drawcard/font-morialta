@@ -1,0 +1,51 @@
+{
+glyphname = z;
+kernLeft = KO_z;
+kernRight = KO_z;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (249,1);
+},
+{
+name = center;
+pos = (249,250);
+},
+{
+name = top;
+pos = (249,501);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(457,0,l),
+(457,56,l),
+(81,56,l),
+(127,31,l),
+(200,170,o),
+(276,294,o),
+(453,452,c),
+(453,500,l),
+(71,500,l),
+(71,446,l),
+(415,446,l),
+(401,478,l),
+(242,333,o),
+(105,177,o),
+(40,28,c),
+(55,0,l)
+);
+}
+);
+width = 497;
+}
+);
+metricLeft = "=n";
+metricRight = "=n";
+unicode = 122;
+}

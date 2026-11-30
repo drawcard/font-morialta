@@ -1,0 +1,41 @@
+{
+glyphname = hookabovecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (211,500);
+},
+{
+name = top;
+pos = (211,772);
+}
+);
+layerId = m01;
+shapes = (
+{
+attr = {
+strokeHeight = 60;
+strokeWidth = 40;
+};
+closed = 0;
+nodes = (
+(189,587,l),
+(235,596,o),
+(258,633,o),
+(258,668,cs),
+(258,706,o),
+(231,742,o),
+(178,742,cs),
+(169,742,o),
+(159,741,o),
+(148,738,c)
+);
+}
+);
+width = 300;
+}
+);
+unicode = 777;
+}

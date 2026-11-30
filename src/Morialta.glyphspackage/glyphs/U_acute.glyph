@@ -1,0 +1,21 @@
+{
+glyphname = Uacute;
+kernLeft = KO_U;
+kernRight = KO_U;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (295,200);
+ref = acutecomb;
+}
+);
+width = 679;
+}
+);
+unicode = 218;
+}

@@ -1,0 +1,27 @@
+{
+glyphname = eogonek;
+kernLeft = KO_e;
+kernRight = KO_e;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (243,500);
+}
+);
+layerId = m01;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (146,0);
+ref = ogonekcomb;
+}
+);
+width = 486;
+}
+);
+unicode = 281;
+}

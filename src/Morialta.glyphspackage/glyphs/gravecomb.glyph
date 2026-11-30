@@ -1,0 +1,34 @@
+{
+glyphname = gravecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (97,500);
+},
+{
+name = top;
+pos = (73,700);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (311,176);
+ref = quotesingle;
+scale = (-1,0.802);
+slant = (-14.7065,0);
+}
+);
+width = 146;
+}
+);
+unicode = 768;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

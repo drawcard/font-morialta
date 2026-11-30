@@ -1,0 +1,21 @@
+{
+glyphname = hungarumlaut;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-14,0);
+ref = acutecomb;
+},
+{
+alignment = -1;
+pos = (127,0);
+ref = acutecomb;
+}
+);
+width = 268;
+}
+);
+unicode = 733;
+}

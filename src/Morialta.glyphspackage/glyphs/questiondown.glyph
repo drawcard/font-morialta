@@ -1,0 +1,26 @@
+{
+glyphname = questiondown;
+kernLeft = KO_underscore;
+kernRight = KO_questiondown;
+layers = (
+{
+layerId = m01;
+metricLeft = "=question";
+metricRight = "=question";
+shapes = (
+{
+angle = 180;
+pos = (545,555);
+ref = question;
+}
+);
+width = 522;
+}
+);
+unicode = 191;
+userData = {
+KernOnSpecialSpacing = {
+R = "spaced-off";
+};
+};
+}

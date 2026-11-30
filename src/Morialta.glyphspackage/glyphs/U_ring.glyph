@@ -1,0 +1,21 @@
+{
+glyphname = Uring;
+kernLeft = KO_U;
+kernRight = KO_U;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (201,200);
+ref = ringcomb;
+}
+);
+width = 679;
+}
+);
+unicode = 366;
+}

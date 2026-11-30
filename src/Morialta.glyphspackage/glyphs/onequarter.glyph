@@ -1,0 +1,30 @@
+{
+glyphname = onequarter;
+kernLeft = KO_onehalf;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (40,0);
+ref = one.numr;
+},
+{
+alignment = -1;
+pos = (297,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (429,0);
+ref = four.dnom;
+}
+);
+width = 765;
+}
+);
+metricLeft = "=X";
+metricRight = "=X";
+unicode = 188;
+}

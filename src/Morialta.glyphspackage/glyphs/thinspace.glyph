@@ -1,0 +1,16 @@
+{
+glyphname = thinspace;
+layers = (
+{
+layerId = m01;
+width = 200;
+}
+);
+unicode = 8201;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

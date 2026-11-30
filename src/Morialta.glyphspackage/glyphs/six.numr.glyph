@@ -1,0 +1,17 @@
+{
+glyphname = six.numr;
+kernLeft = KO_six.numr;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,320);
+ref = six.dnom;
+}
+);
+width = 445;
+}
+);
+metricRight = six.dnom;
+}

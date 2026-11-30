@@ -1,0 +1,40 @@
+{
+glyphname = asciitilde;
+kernLeft = KO_minus;
+kernRight = KO_leftArrow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+attr = {
+strokeWidth = 70;
+};
+closed = 0;
+nodes = (
+(125,274,l),
+(125,344,o),
+(176,384,o),
+(232,384,cs),
+(346,384,o),
+(356,278,o),
+(464,272,cs),
+(526,268,o),
+(577,307,o),
+(573,384,c)
+);
+}
+);
+width = 698;
+}
+);
+metricLeft = "=hyphen";
+metricRight = "=hyphen";
+unicode = 126;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

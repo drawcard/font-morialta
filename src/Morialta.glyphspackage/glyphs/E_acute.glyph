@@ -1,0 +1,21 @@
+{
+glyphname = Eacute;
+kernLeft = KO_H;
+kernRight = KO_E;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (242,200);
+ref = acutecomb;
+}
+);
+width = 583;
+}
+);
+unicode = 201;
+}

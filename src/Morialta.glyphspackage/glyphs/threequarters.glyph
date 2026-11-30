@@ -1,0 +1,29 @@
+{
+glyphname = threequarters;
+kernLeft = KO_three.numr;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = three.numr;
+},
+{
+alignment = -1;
+pos = (376,0);
+ref = fraction;
+},
+{
+alignment = -1;
+pos = (518,0);
+ref = four.dnom;
+}
+);
+width = 854;
+}
+);
+metricLeft = "=X";
+metricRight = "=X";
+unicode = 190;
+}

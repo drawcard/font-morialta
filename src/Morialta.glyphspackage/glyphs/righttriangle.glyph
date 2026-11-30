@@ -1,0 +1,32 @@
+{
+glyphname = righttriangle;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(652,0,l),
+(652,633,l),
+(50,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(626,573,l),
+(602,565,l),
+(602,50,l),
+(114,50,l),
+(106,26,l)
+);
+}
+);
+width = 702;
+}
+);
+metricLeft = "=50";
+metricRight = "=|";
+unicode = 8895;
+}

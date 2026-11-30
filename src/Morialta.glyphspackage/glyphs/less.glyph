@@ -1,0 +1,37 @@
+{
+glyphname = less;
+kernLeft = KO_less;
+layers = (
+{
+layerId = m01;
+metricRight = "=parenleft";
+shapes = (
+{
+closed = 1;
+nodes = (
+(462,122,l),
+(88,310,l),
+(88,252,l),
+(462,443,l),
+(462,513,l),
+(75,313,l),
+(75,312,l),
+(75,250,l),
+(75,249,l),
+(462,51,l)
+);
+}
+);
+width = 507;
+}
+);
+metricLeft = "=parenleft";
+metricRight = "=leftparen";
+unicode = 60;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

@@ -1,0 +1,26 @@
+{
+glyphname = parenright;
+kernLeft = KO_parenright;
+kernRight = KO_parenright;
+layers = (
+{
+layerId = m01;
+metricLeft = "=parenleft";
+metricRight = "=parenleft";
+shapes = (
+{
+pos = (466,0);
+ref = parenleft;
+scale = (-1,1);
+}
+);
+width = 436;
+}
+);
+unicode = 41;
+userData = {
+KernOnSpecialSpacing = {
+L = parenthesis;
+};
+};
+}

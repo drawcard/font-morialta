@@ -1,0 +1,21 @@
+{
+glyphname = Kcommaaccent;
+kernLeft = KO_H;
+kernRight = KO_K;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = K;
+},
+{
+pos = (187,-70);
+ref = commaaccentcomb;
+}
+);
+width = 634;
+}
+);
+unicode = 310;
+}

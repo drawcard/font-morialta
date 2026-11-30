@@ -1,0 +1,45 @@
+{
+glyphname = I;
+kernLeft = KO_H;
+kernRight = KO_H;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (135,0);
+},
+{
+name = ogonek;
+pos = (193,0);
+},
+{
+name = top;
+pos = (130,700);
+},
+{
+name = topleft;
+pos = (46,700);
+}
+);
+layerId = m01;
+metricLeft = "=H";
+metricRight = "=H";
+shapes = (
+{
+closed = 1;
+nodes = (
+(170,0,l),
+(170,700,l),
+(90,700,l),
+(90,0,l)
+);
+}
+);
+width = 260;
+}
+);
+metricLeft = "=H";
+metricRight = "=H";
+unicode = 73;
+}

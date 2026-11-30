@@ -1,0 +1,38 @@
+{
+glyphname = dieresiscomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (190,500);
+},
+{
+name = top;
+pos = (190,710);
+}
+);
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (0,583);
+ref = _part.dot;
+},
+{
+alignment = -1;
+pos = (240,583);
+ref = _part.dot;
+}
+);
+width = 380;
+}
+);
+unicode = 776;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}
